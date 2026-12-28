@@ -1,3 +1,5 @@
+#Group anagrams together
+
 from collections import defaultdict
 
 def group_anagrams(strs):
